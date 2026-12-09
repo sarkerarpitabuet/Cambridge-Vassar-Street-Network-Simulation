@@ -14,3 +14,7 @@ This project focuses on developing a microscopic traffic simulation of the Cambr
 * Implement traffic signal controls.
 * Simulate vehicle interactions and traffic movements.
 * Visualize traffic operations under the configured simulation conditions.
+
+## Visualization of Simulated Traffic Conditions
+
+![Visualization of Simulated Traffic Conditions](Simulation.png)
